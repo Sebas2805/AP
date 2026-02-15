@@ -1,0 +1,12 @@
+C:\Users\sebas\source\repos\AP\AP.Data\obj\Debug\AP.Data.csproj.AssemblyReference.cache
+C:\Users\sebas\source\repos\AP\AP.Data\obj\Debug\AP.Data.csproj.CoreCompileInputs.cache
+C:\Users\sebas\source\repos\AP\AP.Data\bin\Debug\AP.Data.dll.config
+C:\Users\sebas\source\repos\AP\AP.Data\bin\Debug\AP.Data.dll
+C:\Users\sebas\source\repos\AP\AP.Data\bin\Debug\AP.Data.pdb
+C:\Users\sebas\source\repos\AP\AP.Data\bin\Debug\EntityFramework.dll
+C:\Users\sebas\source\repos\AP\AP.Data\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\sebas\source\repos\AP\AP.Data\bin\Debug\EntityFramework.xml
+C:\Users\sebas\source\repos\AP\AP.Data\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\sebas\source\repos\AP\AP.Data\obj\Debug\AP.Data.csproj.Up2Date
+C:\Users\sebas\source\repos\AP\AP.Data\obj\Debug\AP.Data.dll
+C:\Users\sebas\source\repos\AP\AP.Data\obj\Debug\AP.Data.pdb

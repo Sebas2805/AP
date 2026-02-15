@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="AP.Data/AP.Data.csproj" Id="807d6b33-7713-4768-9330-63f180c59401" />
+  <Project Path="AP.Models/AP.Models.csproj" Id="97669695-069f-450b-9476-2e7aeca1c9db" />
+  <Project Path="AP.MVC/AP.MVC.csproj" Id="98cc3128-7e71-4045-adb5-c58bc8f46e15" />
+</Solution>
