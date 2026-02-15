@@ -1,4 +1,5 @@
-﻿using AdvancedProgramming.Data.Repositories;
+﻿using AdvancedProgramming.Data;
+using AdvancedProgramming.Data.Repositories;
 using System;
 using System.Collections.Generic;
 using System.Data;
@@ -29,6 +30,36 @@ namespace AP.Data.Repositories
         /// </summary>
         public RepositorySupplier() : base()
         {
+        }
+
+        public void Add(Supplier entity)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Delete(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public IEnumerable<Supplier> GetAll()
+        {
+            throw new NotImplementedException();
+        }
+
+        public Supplier GetById(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Save()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Update(Supplier entity)
+        {
+            throw new NotImplementedException();
         }
     }
 }

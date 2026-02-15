@@ -30,5 +30,35 @@ namespace AP.Data.Repositories
         public RepositoryInventory() : base()
         {
         }
+
+        public void Add(Inventory entity)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Delete(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public IEnumerable<Inventory> GetAll()
+        {
+            throw new NotImplementedException();
+        }
+
+        public Inventory GetById(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Save()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Update(Inventory entity)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

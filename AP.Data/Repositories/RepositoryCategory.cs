@@ -1,4 +1,6 @@
-﻿using AdvancedProgramming.Data.Repositories;
+﻿using AdvancedProgramming.Data;
+using AdvancedProgramming.Data.Repositories;
+using AP.Data.Entities;
 using System;
 using System.Collections.Generic;
 using System.Data.Entity;
@@ -21,13 +23,43 @@ namespace AP.Data.Repositories
     /// Implements the Repository pattern to encapsulate data access logic.
     /// </summary>
     /// <typeparam name="T">The entity type that this repository manages</typeparam>
-    public class RepositoryCategory : IRepositoryBase<Category>, IRepositoryComponent
+    public class RepositoryCategory : IRepositoryBase<Category>, IRepositoryCategory
     {
         /// <summary>
         /// Initializes a new instance of the RepositoryBase class.
         /// </summary>
         public RepositoryCategory(): base()
         {
+        }
+
+        public void Add(Category entity)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Delete(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public IEnumerable<Category> GetAll()
+        {
+            throw new NotImplementedException();
+        }
+
+        public Category GetById(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Save()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Update(Category entity)
+        {
+            throw new NotImplementedException();
         }
     }
 }

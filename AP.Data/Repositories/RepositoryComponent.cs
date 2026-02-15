@@ -30,5 +30,35 @@ namespace AP.Data.Repositories
         public RepositoryComponent() : base()
         {
         }
+
+        public void Add(Component entity)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Delete(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public IEnumerable<Component> GetAll()
+        {
+            throw new NotImplementedException();
+        }
+
+        public Component GetById(int id)
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Save()
+        {
+            throw new NotImplementedException();
+        }
+
+        public void Update(Component entity)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

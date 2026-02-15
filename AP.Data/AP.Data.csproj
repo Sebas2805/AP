@@ -68,6 +68,11 @@
     <Compile Include="Components.cs">
       <DependentUpon>ProductModel.tt</DependentUpon>
     </Compile>
+    <Compile Include="Entities\Category.cs" />
+    <Compile Include="Entities\Entity.cs" />
+    <Compile Include="Entities\Product.cs" />
+    <Compile Include="Entities\Role.cs" />
+    <Compile Include="Entities\Supplier.cs" />
     <Compile Include="Inventory.cs">
       <DependentUpon>ProductModel.tt</DependentUpon>
     </Compile>

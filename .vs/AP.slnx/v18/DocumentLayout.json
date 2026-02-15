@@ -3,43 +3,63 @@
   "WorkspaceRootPath": "C:\\Users\\sebas\\source\\repos\\AP\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|C:\\Users\\sebas\\source\\repos\\AP\\ap.data\\repositories\\repositorytask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositorytask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\repositories\\repositorysupplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositorysupplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\repositories\\repositorytask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositorytask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\repositories\\repositoryrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|C:\\Users\\sebas\\source\\repos\\AP\\ap.data\\repositories\\repositoryrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositoryrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\repositories\\repositoryproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\entities\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\entities\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|C:\\Users\\sebas\\source\\repos\\AP\\ap.data\\repositories\\repositoryproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositoryproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\repositories\\repositorycategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositorycategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\repositories\\reposirotynotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\reposirotynotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\repositories\\repositoryinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|C:\\Users\\sebas\\source\\repos\\AP\\ap.data\\repositories\\repositoryinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositoryinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\repositories\\repositorycomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|C:\\Users\\sebas\\source\\repos\\AP\\ap.data\\repositories\\repositorycomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositorycomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{98CC3128-7E71-4045-ADB5-C58BC8F46E15}|AP.MVC\\AP.MVC.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.mvc\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|C:\\Users\\sebas\\source\\repos\\AP\\ap.data\\repositories\\repositorycategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositorycategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|c:\\users\\sebas\\source\\repos\\ap\\ap.data\\entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|C:\\Users\\sebas\\source\\repos\\AP\\ap.data\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|C:\\Users\\sebas\\source\\repos\\AP\\ap.data\\repositories\\reposirotynotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{807D6B33-7713-4768-9330-63F180C59401}|AP.Data\\AP.Data.csproj|solutionrelative:ap.data\\repositories\\reposirotynotification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98CC3128-7E71-4045-ADB5-C58BC8F46E15}|AP.MVC\\AP.MVC.csproj|C:\\Users\\sebas\\source\\repos\\AP\\ap.mvc\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{98CC3128-7E71-4045-ADB5-C58BC8F46E15}|AP.MVC\\AP.MVC.csproj|solutionrelative:ap.mvc\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -118,7 +138,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 233,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -126,67 +146,67 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Supplier.cs",
+              "RelativeDocumentMoniker": "AP.Data\\Entities\\Supplier.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Supplier.cs",
+              "RelativeToolTip": "AP.Data\\Entities\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:54:51.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "AP.Data\\Entities\\Role.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Role.cs",
+              "RelativeToolTip": "AP.Data\\Entities\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:54:16.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "AP.Data\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Product.cs",
+              "RelativeToolTip": "AP.Data\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:51:56.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
               "Title": "RepositorySupplier.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositorySupplier.cs",
               "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositorySupplier.cs",
               "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositorySupplier.cs",
               "RelativeToolTip": "AP.Data\\Repositories\\RepositorySupplier.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABDAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-15T20:17:23.386Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "RepositoryTask.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryTask.cs",
-              "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositoryTask.cs",
-              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryTask.cs",
-              "RelativeToolTip": "AP.Data\\Repositories\\RepositoryTask.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAswA8AAAAOAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-15T20:16:50.427Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "RepositoryRole.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryRole.cs",
-              "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositoryRole.cs",
-              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryRole.cs",
-              "RelativeToolTip": "AP.Data\\Repositories\\RepositoryRole.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAswBAAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-15T20:15:39.978Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "RepositoryProduct.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryProduct.cs",
               "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositoryProduct.cs",
               "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryProduct.cs",
               "RelativeToolTip": "AP.Data\\Repositories\\RepositoryProduct.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAswBEAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABwAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-15T20:14:42.202Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ReposirotyNotification.cs",
-              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\ReposirotyNotification.cs",
-              "RelativeDocumentMoniker": "AP.Data\\Repositories\\ReposirotyNotification.cs",
-              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\ReposirotyNotification.cs",
-              "RelativeToolTip": "AP.Data\\Repositories\\ReposirotyNotification.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-15T20:01:01.567Z",
               "EditorCaption": ""
             },
             {
@@ -197,7 +217,7 @@
               "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositoryInventory.cs",
               "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryInventory.cs",
               "RelativeToolTip": "AP.Data\\Repositories\\RepositoryInventory.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAswBAAAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswBAAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-15T19:59:25.225Z",
               "EditorCaption": ""
@@ -210,27 +230,91 @@
               "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositoryComponent.cs",
               "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryComponent.cs",
               "RelativeToolTip": "AP.Data\\Repositories\\RepositoryComponent.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAswBIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAswBgAAAA1AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-15T19:57:20.065Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
+              "Title": "RepositoryRole.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryRole.cs",
+              "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositoryRole.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryRole.cs",
+              "RelativeToolTip": "AP.Data\\Repositories\\RepositoryRole.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswCAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:15:39.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RepositoryTask.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryTask.cs",
+              "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositoryTask.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryTask.cs",
+              "RelativeToolTip": "AP.Data\\Repositories\\RepositoryTask.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:16:50.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
               "Title": "RepositoryCategory.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryCategory.cs",
               "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositoryCategory.cs",
               "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryCategory.cs",
               "RelativeToolTip": "AP.Data\\Repositories\\RepositoryCategory.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAswBAAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-15T19:37:42.521Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "AP.Data\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Category.cs",
+              "RelativeToolTip": "AP.Data\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:50:58.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Entity.cs",
+              "RelativeDocumentMoniker": "AP.Data\\Entities\\Entity.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Entities\\Entity.cs",
+              "RelativeToolTip": "AP.Data\\Entities\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:51:39.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ReposirotyNotification.cs",
+              "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\ReposirotyNotification.cs",
+              "RelativeDocumentMoniker": "AP.Data\\Repositories\\ReposirotyNotification.cs",
+              "ToolTip": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\ReposirotyNotification.cs",
+              "RelativeToolTip": "AP.Data\\Repositories\\ReposirotyNotification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T20:01:01.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
               "Title": "RepositoryBase.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Repositories\\RepositoryBase.cs",
               "RelativeDocumentMoniker": "AP.Data\\Repositories\\RepositoryBase.cs",
@@ -238,12 +322,11 @@
               "RelativeToolTip": "AP.Data\\Repositories\\RepositoryBase.cs",
               "ViewState": "AgIAAH0AAAAAAAAAAAAqwIsAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-15T19:13:16.65Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-15T19:13:16.65Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 15,
               "Title": "Class2.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Class2.cs",
               "RelativeDocumentMoniker": "AP.Data\\Class2.cs",
@@ -255,7 +338,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 16,
               "Title": "TasksController.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Controllers\\TasksController.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Controllers\\TasksController.cs",
@@ -267,7 +350,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 14,
               "Title": "Global.asax.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Global.asax.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Global.asax.cs",
@@ -275,12 +358,11 @@
               "RelativeToolTip": "AP.MVC\\Global.asax.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-10T02:59:51.288Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-10T02:59:51.288Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 17,
               "Title": "ProductsController.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Controllers\\ProductsController.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Controllers\\ProductsController.cs",
@@ -292,7 +374,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 18,
               "Title": "RolesController.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Controllers\\RolesController.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Controllers\\RolesController.cs",
@@ -304,7 +386,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 19,
               "Title": "NotificationsController.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Controllers\\NotificationsController.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Controllers\\NotificationsController.cs",
@@ -316,7 +398,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 20,
               "Title": "InventoryController.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Controllers\\InventoryController.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Controllers\\InventoryController.cs",
@@ -328,7 +410,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 21,
               "Title": "ComponentsController.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Controllers\\ComponentsController.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Controllers\\ComponentsController.cs",
@@ -340,7 +422,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 22,
               "Title": "CategoriesController.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Controllers\\CategoriesController.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Controllers\\CategoriesController.cs",
@@ -352,7 +434,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 23,
               "Title": "SupplierController.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Controllers\\SupplierController.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Controllers\\SupplierController.cs",
@@ -364,7 +446,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 25,
               "Title": "ProductModel.Context.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\ProductModel.Context.cs",
               "RelativeDocumentMoniker": "AP.Data\\ProductModel.Context.cs",
@@ -376,7 +458,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 26,
               "Title": "Web.config",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Web.config",
               "RelativeDocumentMoniker": "AP.MVC\\Web.config",
@@ -389,7 +471,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 27,
               "Title": "App.Config",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\App.Config",
               "RelativeDocumentMoniker": "AP.Data\\App.Config",
@@ -397,12 +479,11 @@
               "RelativeToolTip": "AP.Data\\App.Config",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-02-08T19:13:39.382Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-08T19:13:39.382Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 28,
               "Title": "ProductModel.edmx [Diagram1]",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\ProductModel.edmx",
               "RelativeDocumentMoniker": "AP.Data\\ProductModel.edmx",
@@ -413,7 +494,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 24,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Data\\Class1.cs",
               "RelativeDocumentMoniker": "AP.Data\\Class1.cs",
@@ -425,7 +506,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 29,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "AP.MVC\\Controllers\\HomeController.cs",
@@ -437,7 +518,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 30,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.MVC\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "AP.MVC\\Views\\Shared\\_Layout.cshtml",
@@ -449,7 +530,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
+              "DocumentIndex": 31,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\Users\\sebas\\source\\repos\\AP\\AP.Models\\Class1.cs",
               "RelativeDocumentMoniker": "AP.Models\\Class1.cs",
